@@ -27,3 +27,6 @@ https://communities.intel.com/message/279636
 http://www.emutexlabs.com/ubilinux/29-ubilinux/218-ubilinux-installation-instructions-for-intel-edison
 
 https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison
+
+## Nano
+http://www.linuxfromscratch.org/blfs/view/svn/postlfs/nano.html
