@@ -1,4 +1,4 @@
-
+http://www.intel.com/support/edison/sb/CS-035280.htm
 
 Flash the Drive Enable WiFi
 
