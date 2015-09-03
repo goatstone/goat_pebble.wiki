@@ -1,3 +1,7 @@
+
+Install git
+https://github.com/intel-iot-devkit/edison-guides/wiki/Installing-Git-on-Intel-Edison
+
 http://www.intel.com/support/edison/sb/CS-035280.htm
 
 Flash the Drive Enable WiFi
