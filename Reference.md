@@ -30,3 +30,8 @@ https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison
 
 ## Nano
 http://www.linuxfromscratch.org/blfs/view/svn/postlfs/nano.html
+
+## Automatic Scripting at Boot-Up
+
+http://stephaniemoyerman.com/?p=41
+
