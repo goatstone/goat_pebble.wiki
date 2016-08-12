@@ -28,3 +28,5 @@ https://software.intel.com/en-us/node-js-templates-for-intel-xdk
 https://github.com/intel-iot-devkit/mraa/tree/master/examples/javascript
 
 http://iotdk.intel.com/docs/master/mraa/python/example.html#pwm
+
+http://www.i-programmer.info/programming/hardware/8777-exploring-edison-pwm.html?start=1
