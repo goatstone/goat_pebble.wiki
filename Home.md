@@ -14,4 +14,11 @@ http://www.dfrobot.com/index.php?route=product/product&product_id=1244#.V61bj45G
 
 http://blog.farsinotare.com/2015/12/26/blinking-leds-with-edison/
 
+https://www.arduino.cc/en/ArduinoCertified/IntelEdison#toc9
+
+http://www.digikey.com/en/articles/techzone/2014/feb/led-color-shift-under-pwm-dimming
+
+https://www.hackster.io/seeed/products/grove-starter-kit-plus-for-intel-edison
+
+http://johnny-five.io/news/intel-edison-+-grove-iot-kit-examples/
 http://www.dfrobot.com/index.php?route=product/product&product_id=1244#.V61bj45GuRs
