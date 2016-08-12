@@ -24,3 +24,7 @@ http://johnny-five.io/news/intel-edison-+-grove-iot-kit-examples/
 http://www.dfrobot.com/index.php?route=product/product&product_id=1244#.V61bj45GuRs
 
 https://software.intel.com/en-us/node-js-templates-for-intel-xdk
+
+https://github.com/intel-iot-devkit/mraa/tree/master/examples/javascript
+
+http://iotdk.intel.com/docs/master/mraa/python/example.html#pwm
