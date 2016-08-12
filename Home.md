@@ -22,3 +22,5 @@ https://www.hackster.io/seeed/products/grove-starter-kit-plus-for-intel-edison
 
 http://johnny-five.io/news/intel-edison-+-grove-iot-kit-examples/
 http://www.dfrobot.com/index.php?route=product/product&product_id=1244#.V61bj45GuRs
+
+https://software.intel.com/en-us/node-js-templates-for-intel-xdk
